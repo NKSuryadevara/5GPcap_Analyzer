@@ -7,8 +7,8 @@ import streamlit as st
 import streamlit.components.v1 as components
 from pcap_analyzer import analyze, render_html
 
-st.set_page_config(page_title="5G PCAP Insight", page_icon="", layout="wide")
-st.title("5G PCAP Insight")
+st.set_page_config(page_title="5G PCAP Insight-PDF File transmission", page_icon="", layout="wide")
+st.title("5G PCAP Insight (Only PDF file transmission")
 st.write("Upload a packet capture to see aN evidence based 5G network analysis.")
 st.caption("PCAP/PCAPNG · cleartext HTTP upload verification · inferred topology · packet-number references")
 uploaded = st.file_uploader("Choose a PCAP or PCAPNG file", type=["pcap", "pcapng"], accept_multiple_files=False)
